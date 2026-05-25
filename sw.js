@@ -1,7 +1,7 @@
 const CACHE = 'todo-v2';
 const ASSETS = [
   '.',
-  'todo.html',
+  'index.html',
   'manifest.json',
   'icon.svg',
   'icon-192.png',
